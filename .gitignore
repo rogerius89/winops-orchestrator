@@ -1,0 +1,36 @@
+# Lokale configuratie en geheimen
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+.vault_pass
+.vault_password
+
+# Dependencies en virtuele omgevingen
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build-output, caches en logs
+dist/
+build/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Ansible runtime-output
+*.retry
+artifacts/
+
+# Lokale editor- en besturingssysteembestanden
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

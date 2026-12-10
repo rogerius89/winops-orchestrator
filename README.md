@@ -1,16 +1,19 @@
-# Ansible Runner UI
+# WinOps Orchestrator
 
-Project voor een gebruikersinterface voor het uitvoeren van Ansible-playbooks.
+Zelfstandige orchestrator voor Windows-beheertaken, met een intuïtieve webinterface voor gebruikers zonder scriptingkennis.
 
 Dit project bevindt zich in de opstartfase. Er is nog geen applicatiecode of installatieprocedure beschikbaar.
 
-## Koppelen aan GitHub
+## Uitgangspunten
 
-Maak op GitHub een lege repository `ansible-runner-ui` aan, zonder README, `.gitignore` of licentie. Voer daarna vanuit deze map uit:
+- Draait native op Windows Server, onafhankelijk van Azure DevOps.
+- Voert PowerShell-taken agentless uit op doelservers via WinRM.
+- Beheerders beheren inventory, credentials, taken en invoerformulieren.
+- Gebruikers starten toegestane taken via duidelijke formulieren.
+- Beheerders kiezen WinRM HTTP of HTTPS per server of voor meerdere servers tegelijk: alle servers, een selectie of meerdere zoekresultaten.
+- Het gekozen WinRM-protocol moet op de doelservers zijn ingericht.
+- De definitieve technologie en verdere features worden nog bepaald.
 
-```powershell
-git add .
-git commit -m "Initial project setup"
-git remote add origin https://github.com/rogerius89/ansible-runner-ui.git
-git push -u origin main
-```
+## Repository
+
+De beoogde repositorynaam is `winops-orchestrator`.
